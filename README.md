@@ -2,7 +2,7 @@
 
 **OASIS Omniverse · Build on Web5**
 
-STAR is the Web5 developer platform of the OASIS Omniverse. It provides everything a developer needs to build, deploy and manage OAPPs (OASIS Applications) — from the ODK (OASIS Developer Kit) to the STAR API, STAR CLI, and COSMIC ORM for a common data model across supported storage providers. The [OASIS provider registry](https://web4.oasisomniverse.one/providers.html) lists 234 provider projects.
+STAR is the Web5 developer platform of the OASIS Omniverse. It provides everything a developer needs to build, deploy and manage OAPPs (OASIS Applications) — from the ODK (OASIS Developer Kit) to the STAR API, STAR CLI, and COSMIC ORM for a common data model across supported storage providers. The [OASIS provider registry](https://web4.oasisomniverse.one/providers.html) lists 238 provider projects.
 
 ## Components
 
